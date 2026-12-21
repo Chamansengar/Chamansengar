@@ -4,15 +4,15 @@
 
 💻 Role      : Full Stack Developer
 
-🚀 Stack     : MERN | TypeScript | Firebase | Fastapi
+🚀 Stack     : MERN | Python | Firebase | Fast API
 
 🧠 Learning  : AI | Machine Learning | Deep Learning
 
 ☁️ Cloud     : Vercel
 
-🗄 Database  : MongoDB | MySQL
+🗄 Database  : MongoDB | MySQL | Postgresql
 
-⚙️ Languages : C | C++ | Java | Python | TypeScript | JavaScript | Fastapi
+⚙️ Languages : C | C++ | Java | Python | TypeScript | JavaScript | Fastapi | SQL
 
 📈 Interests : Open Source • System Design • AI Applications 
 
