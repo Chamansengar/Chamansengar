@@ -6,7 +6,7 @@
 
 🚀 Stack     : MERN | Python | Firebase | Fast API
 
-🧠 Learning  : AI | Machine Learning | Deep Learning
+🧠 Learning  : AI | Machine Learning | Deep Learning | DSA
 
 ☁️ Cloud     : Vercel
 
@@ -14,7 +14,7 @@
 
 ⚙️ Languages : C | C++ | Java | Python | TypeScript | JavaScript | Fastapi | SQL
 
-📈 Interests : Open Source • System Design • AI Applications 
+📈 Interests : Open Source • System Design • AI/ML Applications 
 
 📍 Location  : India<br>
 
